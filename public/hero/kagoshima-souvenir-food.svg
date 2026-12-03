@@ -1,0 +1,99 @@
+<svg viewBox="0 0 1200 500" xmlns="http://www.w3.org/2000/svg">
+  <!-- 背景 -->
+  <rect width="1200" height="500" fill="#F2F4F3"/>
+
+  <!-- 背景幾何学ガイドライン -->
+  <path d="M 100 250 L 1100 250" stroke="#CDD5D6" stroke-width="2" stroke-dasharray="6 6"/>
+  <circle cx="230" cy="250" r="160" fill="none" stroke="#CDD5D6" stroke-width="2"/>
+  
+  <!-- 左エリア：鹿児島の豊かな食材・素材（抽象表現） -->
+  <g id="source-group">
+    <!-- 火山・風土を象徴する抽象幾何学 -->
+    <polygon points="150,320 230,190 310,320" fill="#CDD5D6"/>
+    <polygon points="180,320 230,220 280,320" fill="#14495B"/>
+    <path d="M 215 175 Q 230 150 245 175" fill="none" stroke="#D9A227" stroke-width="4" stroke-linecap="round"/>
+    
+    <!-- 食材の広がりを示すノード -->
+    <circle cx="130" cy="180" r="24" fill="#14495B"/>
+    <circle cx="130" cy="180" r="10" fill="#D9A227"/>
+    
+    <circle cx="310" cy="170" r="18" fill="#CDD5D6"/>
+    <circle cx="330" cy="270" r="22" fill="#14495B"/>
+    <circle cx="140" cy="300" r="16" fill="#CDD5D6"/>
+  </g>
+
+  <!-- 接続ライン（収束の流れ） -->
+  <path d="M 360 250 L 440 250" stroke="#14495B" stroke-width="4"/>
+  <polygon points="435,242 450,250 435,258" fill="#14495B"/>
+
+  <!-- 中央エリア：地元目線による厳選・フィルター -->
+  <g id="filter-group">
+    <!-- 絞り込みを表す多角形構造 -->
+    <polygon points="460,130 600,190 600,310 460,370" fill="#14495B"/>
+    <polygon points="480,160 580,205 580,295 480,340" fill="#F2F4F3"/>
+    <polygon points="500,190 560,220 560,280 500,310" fill="#D9A227"/>
+    
+    <!-- 中央ラベル -->
+    <text x="530" y="80" font-family="sans-serif" font-size="22" font-weight="bold" fill="#10171C" text-anchor="middle">地元目線</text>
+    <line x1="480" y1="95" x2="580" y2="95" stroke="#14495B" stroke-width="3"/>
+  </g>
+
+  <!-- 接続ライン（展開の流れ） -->
+  <path d="M 600 250 L 670 250" stroke="#D9A227" stroke-width="4"/>
+  
+  <!-- 3方向への分岐ライン -->
+  <path d="M 670 250 Q 720 250 750 140" fill="none" stroke="#D9A227" stroke-width="3"/>
+  <path d="M 670 250 L 750 250" fill="none" stroke="#D9A227" stroke-width="3"/>
+  <path d="M 670 250 Q 720 250 750 360" fill="none" stroke="#D9A227" stroke-width="3"/>
+
+  <!-- 右エリア：厳選された3つの絶品お土産グルメ -->
+  <g id="result-group">
+    <text x="925" y="55" font-family="sans-serif" font-size="24" font-weight="bold" fill="#10171C" text-anchor="middle">厳選逸品</text>
+    <line x1="865" y1="68" x2="985" y2="68" stroke="#D9A227" stroke-width="3"/>
+
+    <!-- 逸品カード 1: 黒豚・肉グルメ -->
+    <g transform="translate(750, 90)">
+      <rect width="350" height="100" rx="12" fill="#14495B"/>
+      <rect x="10" y="10" width="330" height="80" rx="8" fill="#14495B" stroke="#CDD5D6" stroke-width="2"/>
+      <circle cx="55" cy="50" r="28" fill="#D9A227"/>
+      <!-- アイコン抽象：豚肉/層 -->
+      <rect x="40" y="38" width="30" height="6" rx="3" fill="#10171C"/>
+      <rect x="40" y="47" width="30" height="6" rx="3" fill="#F2F4F3"/>
+      <rect x="40" y="56" width="30" height="6" rx="3" fill="#10171C"/>
+      <!-- インジケーターラック -->
+      <rect x="100" y="35" width="180" height="12" rx="6" fill="#F2F4F3"/>
+      <rect x="100" y="57" width="110" height="8" rx="4" fill="#CDD5D6"/>
+      <circle cx="305" cy="50" r="8" fill="#D9A227"/>
+    </g>
+
+    <!-- 逸品カード 2: 特製もつ鍋 -->
+    <g transform="translate(750, 200)">
+      <rect width="350" height="100" rx="12" fill="#14495B"/>
+      <rect x="10" y="10" width="330" height="80" rx="8" fill="#14495B" stroke="#CDD5D6" stroke-width="2"/>
+      <circle cx="55" cy="50" r="28" fill="#D9A227"/>
+      <!-- アイコン抽象：鍋/熱気 -->
+      <path d="M 40 55 A 15 15 0 0 0 70 55 Z" fill="#10171C"/>
+      <path d="M 45 42 Q 48 35 45 30" fill="none" stroke="#F2F4F3" stroke-width="2.5" stroke-linecap="round"/>
+      <path d="M 55 42 Q 58 35 55 30" fill="none" stroke="#F2F4F3" stroke-width="2.5" stroke-linecap="round"/>
+      <path d="M 65 42 Q 68 35 65 30" fill="none" stroke="#F2F4F3" stroke-width="2.5" stroke-linecap="round"/>
+      <!-- インジケーターラック -->
+      <rect x="100" y="35" width="200" height="12" rx="6" fill="#F2F4F3"/>
+      <rect x="100" y="57" width="140" height="8" rx="4" fill="#CDD5D6"/>
+      <circle cx="305" cy="50" r="8" fill="#D9A227"/>
+    </g>
+
+    <!-- 逸品カード 3: 鳥刺し・新鮮品 -->
+    <g transform="translate(750, 310)">
+      <rect width="350" height="100" rx="12" fill="#14495B"/>
+      <rect x="10" y="10" width="330" height="80" rx="8" fill="#14495B" stroke="#CDD5D6" stroke-width="2"/>
+      <circle cx="55" cy="50" r="28" fill="#D9A227"/>
+      <!-- アイコン抽象：刺身/角切り -->
+      <polygon points="55,32 68,43 55,54 42,43" fill="#10171C"/>
+      <polygon points="55,46 68,57 55,68 42,57" fill="#F2F4F3"/>
+      <!-- インジケーターラック -->
+      <rect x="100" y="35" width="160" height="12" rx="6" fill="#F2F4F3"/>
+      <rect x="100" y="57" width="90" height="8" rx="4" fill="#CDD5D6"/>
+      <circle cx="305" cy="50" r="8" fill="#D9A227"/>
+    </g>
+  </g>
+</svg>
