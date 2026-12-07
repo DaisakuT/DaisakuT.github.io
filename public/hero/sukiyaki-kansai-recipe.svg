@@ -1,0 +1,65 @@
+<svg viewBox="0 0 1200 500" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="500" fill="#F2F4F3"/>
+
+  <rect x="510" y="35" width="180" height="46" rx="23" fill="#14495B"/>
+  <text x="600" y="66" fill="#F2F4F3" font-family="sans-serif" font-size="20" font-weight="bold" text-anchor="middle">関西風</text>
+
+  <path d="M 375 255 L 435 255" stroke="#10171C" stroke-width="4" stroke-dasharray="6 6"/>
+  <polygon points="435,247 450,255 435,263" fill="#10171C"/>
+
+  <path d="M 745 255 L 805 255" stroke="#10171C" stroke-width="4" stroke-dasharray="6 6"/>
+  <polygon points="805,247 820,255 805,263" fill="#10171C"/>
+
+  <g transform="translate(100, 100)">
+    <rect width="260" height="310" rx="16" fill="#CDD5D6"/>
+    <circle cx="45" cy="45" r="18" fill="#14495B"/>
+    <text x="45" y="50" fill="#F2F4F3" font-family="sans-serif" font-size="14" font-weight="bold" text-anchor="middle">01</text>
+    
+    <circle cx="130" cy="155" r="65" fill="#14495B"/>
+    <rect x="123" y="220" width="14" height="35" rx="7" fill="#14495B"/>
+    
+    <rect x="90" y="135" width="55" height="18" rx="9" fill="#D9A227" transform="rotate(-15 117 144)"/>
+    <rect x="115" y="160" width="55" height="18" rx="9" fill="#D9A227" transform="rotate(10 142 169)"/>
+    
+    <text x="130" y="275" fill="#10171C" font-family="sans-serif" font-size="22" font-weight="bold" text-anchor="middle">焼く</text>
+  </g>
+
+  <g transform="translate(470, 80)">
+    <rect width="260" height="330" rx="16" fill="#14495B"/>
+    
+    <path d="M 0 16 Q 0 0 16 0 L 244 0 Q 260 0 260 16 L 260 24 L 0 24 Z" fill="#D9A227"/>
+    
+    <circle cx="45" cy="55" r="18" fill="#D9A227"/>
+    <text x="45" y="60" fill="#10171C" font-family="sans-serif" font-size="14" font-weight="bold" text-anchor="middle">02</text>
+
+    <circle cx="130" cy="165" r="65" fill="#D9A227"/>
+    <rect x="123" y="230" width="14" height="35" rx="7" fill="#D9A227"/>
+    
+    <rect x="98" y="140" width="18" height="18" rx="3" fill="#F2F4F3" transform="rotate(12 107 149)"/>
+    <rect x="125" y="130" width="16" height="16" rx="3" fill="#F2F4F3" transform="rotate(-20 133 138)"/>
+    
+    <path d="M 145 155 C 145 145 160 140 160 155 C 160 165 145 175 145 155 Z" fill="#10171C"/>
+    <path d="M 115 170 C 115 162 126 158 126 170 C 126 178 115 184 115 170 Z" fill="#10171C"/>
+
+    <text x="130" y="295" fill="#F2F4F3" font-family="sans-serif" font-size="22" font-weight="bold" text-anchor="middle">味付け</text>
+  </g>
+
+  <g transform="translate(840, 100)">
+    <rect width="260" height="310" rx="16" fill="#CDD5D6"/>
+    <circle cx="45" cy="45" r="18" fill="#14495B"/>
+    <text x="45" y="50" fill="#F2F4F3" font-family="sans-serif" font-size="14" font-weight="bold" text-anchor="middle">03</text>
+
+    <circle cx="130" cy="155" r="65" fill="#14495B"/>
+    <rect x="123" y="220" width="14" height="35" rx="7" fill="#14495B"/>
+    
+    <circle cx="108" cy="138" r="14" fill="#D9A227"/>
+    <rect x="132" y="130" width="22" height="22" rx="4" fill="#F2F4F3"/>
+    <path d="M 98 165 C 108 152 125 152 135 165 C 145 178 125 183 108 178 Z" fill="#CDD5D6"/>
+    <circle cx="144" cy="166" r="10" fill="#D9A227"/>
+
+    <text x="130" y="275" fill="#10171C" font-family="sans-serif" font-size="22" font-weight="bold" text-anchor="middle">煮込む</text>
+  </g>
+
+  <rect x="100" y="445" width="1000" height="6" rx="3" fill="#CDD5D6"/>
+  <rect x="470" y="445" width="260" height="6" rx="3" fill="#D9A227"/>
+</svg>
