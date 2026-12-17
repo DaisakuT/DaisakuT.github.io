@@ -1,0 +1,66 @@
+<svg viewBox="0 0 1200 500" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="500" fill="#F2F4F3" />
+
+  <!-- ステップ連結ライン -->
+  <line x1="370" y1="230" x2="430" y2="230" stroke="#CDD5D6" stroke-width="4" stroke-dasharray="8 8" />
+  <polygon points="430,224 442,230 430,236" fill="#14495B" />
+  <line x1="770" y1="230" x2="830" y2="230" stroke="#CDD5D6" stroke-width="4" stroke-dasharray="8 8" />
+  <polygon points="830,224 842,230 830,236" fill="#14495B" />
+
+  <!-- Section 1: 天文館（街巡り・サウナ・体験） -->
+  <g transform="translate(100, 70)">
+    <rect x="0" y="0" width="270" height="320" rx="16" fill="#F2F4F3" stroke="#CDD5D6" stroke-width="2" />
+    <!-- 街路・アーケードの幾何学パターン -->
+    <rect x="35" y="45" width="200" height="150" rx="8" fill="#CDD5D6" opacity="0.3" />
+    <line x1="35" y1="120" x2="235" y2="120" stroke="#14495B" stroke-width="3" />
+    <line x1="135" y1="45" x2="135" y2="195" stroke="#14495B" stroke-width="3" />
+    <!-- 巡る拠点（サウナ・ランチ・街歩き）の抽象シンボル -->
+    <circle cx="85" cy="82" r="22" fill="#14495B" />
+    <path d="M 85,72 Q 88,77 85,82 Q 82,87 85,92" fill="none" stroke="#F2F4F3" stroke-width="2.5" />
+    <circle cx="185" cy="82" r="22" fill="#D9A227" />
+    <rect x="176" y="73" width="18" height="18" rx="2" fill="#F2F4F3" />
+    <circle cx="135" cy="158" r="18" fill="#14495B" />
+    <polygon points="135,147 144,163 126,163" fill="#D9A227" />
+    <text x="135" y="255" font-family="sans-serif" font-size="22" font-weight="bold" fill="#10171C" text-anchor="middle">天文館</text>
+  </g>
+
+  <!-- Section 2: 白熊（かき氷・発祥） -->
+  <g transform="translate(465, 70)">
+    <rect x="0" y="0" width="270" height="320" rx="16" fill="#F2F4F3" stroke="#14495B" stroke-width="3" />
+    <!-- 器の台形 -->
+    <polygon points="65,200 205,200 185,230 85,230" fill="#14495B" />
+    <rect x="120" y="230" width="30" height="12" fill="#14495B" />
+    <rect x="100" y="242" width="70" height="6" rx="3" fill="#14495B" />
+    <!-- 氷のドーム -->
+    <path d="M 65,200 Q 135,50 205,200 Z" fill="#CDD5D6" />
+    <path d="M 80,195 Q 135,75 190,195 Z" fill="#F2F4F3" />
+    <!-- フルーツ・トッピングの幾何学的抽象配置（幾何学的な白熊配置） -->
+    <circle cx="115" cy="130" r="10" fill="#14495B" />
+    <circle cx="155" cy="130" r="10" fill="#14495B" />
+    <circle cx="135" cy="155" r="13" fill="#D9A227" />
+    <circle cx="100" cy="165" r="7" fill="#D9A227" />
+    <circle cx="170" cy="165" r="7" fill="#14495B" />
+    <polygon points="135,90 142,105 128,105" fill="#D9A227" />
+    <text x="135" y="285" font-family="sans-serif" font-size="24" font-weight="bold" fill="#10171C" text-anchor="middle">白熊</text>
+  </g>
+
+  <!-- Section 3: 満喫（サイズ選び・テイクアウト・充足） -->
+  <g transform="translate(830, 70)">
+    <rect x="0" y="0" width="270" height="320" rx="16" fill="#F2F4F3" stroke="#CDD5D6" stroke-width="2" />
+    <!-- 多様な楽しみ方（大・小サイズ / テイクアウト）の比較幾何学 -->
+    <g transform="translate(35, 45)">
+      <!-- レギュラーサイズ -->
+      <polygon points="35,140 85,140 75,155 45,155" fill="#CDD5D6" />
+      <path d="M 35,140 Q 60,60 85,140 Z" fill="#14495B" />
+      <circle cx="60" cy="95" r="5" fill="#D9A227" />
+      <!-- ベビー/持ち帰りサイズ -->
+      <polygon points="120,140 155,140 148,155 127,155" fill="#CDD5D6" />
+      <path d="M 120,140 Q 137.5,85 155,140 Z" fill="#D9A227" />
+      <!-- 満喫のスパーク/星型幾何 -->
+      <polygon points="160,50 165,65 180,70 165,75 160,90 155,75 140,70 155,65" fill="#D9A227" />
+      <circle cx="40" cy="45" r="4" fill="#14495B" />
+      <circle cx="100" cy="40" r="6" fill="#CDD5D6" />
+    </g>
+    <text x="135" y="255" font-family="sans-serif" font-size="22" font-weight="bold" fill="#10171C" text-anchor="middle">満喫</text>
+  </g>
+</svg>
