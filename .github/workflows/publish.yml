@@ -6,23 +6,29 @@ on:
     - cron: "0 0 * * 1,4"
   workflow_dispatch:
 
+concurrency:
+  group: article-generation-${{ github.ref }}
+  cancel-in-progress: false
+
 permissions:
   contents: write
   pull-requests: write
+  actions: write
 
 jobs:
   write-article:
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     env:
       # "true" にすると、確認なしで直接公開されます
-      DIRECT_PUSH: "false"
+      DIRECT_PUSH: "true"
 
     steps:
       - uses: actions/checkout@v4
 
       - uses: actions/setup-node@v4
         with:
-          node-version: "20"
+          node-version: "22"
 
       - name: SNS投稿データを整形
         run: node scripts/normalize.mjs
@@ -56,6 +62,14 @@ jobs:
             問題なければ Merge を押すと公開されます。
           delete-branch: true
 
+      - name: 公開前のビルド確認
+        if: steps.diff.outputs.changed == 'true' && env.DIRECT_PUSH == 'true'
+        env:
+          SITE_URL: https://blog.telass.jp
+        run: |
+          npm ci
+          npm run build
+
       - name: 直接公開（DIRECT_PUSH が true のとき）
         if: steps.diff.outputs.changed == 'true' && env.DIRECT_PUSH == 'true'
         run: |
@@ -63,4 +77,11 @@ jobs:
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add -A
           git commit -m "記事を追加"
-          git push
+          git push origin HEAD:main
+
+      # GITHUB_TOKEN による push では公開ワークフローが起動しないため、明示的に起動します。
+      - name: サイト公開を起動
+        if: steps.diff.outputs.changed == 'true' && env.DIRECT_PUSH == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run deploy.yml --ref main
